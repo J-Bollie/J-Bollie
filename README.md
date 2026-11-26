@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, My name is Jensen Bollen</h1>
-<h3 align="center">Currently working as a AWS Cloud Developer developer based in <b>Belgium</b></h3>
+<h3 align="center">Currently working as a Cloud Developer developer based in <b>Belgium</b></h3>
 
 <br />
 
